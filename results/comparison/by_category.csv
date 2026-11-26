@@ -1,9 +1,0 @@
-model,category,n,mean_cer,mean_wer,mean_token_precision,mean_token_recall,mean_token_f1,mean_latency_sec
-doctr,nontext,3,0.5169,0.6761,0.8313,0.7677,0.7972,0.4726
-doctr,text,3,0.1948,0.3651,0.8266,0.6828,0.7439,0.6039
-easyocr,nontext,3,0.6418,0.8902,0.3051,0.212,0.2489,1.4899
-easyocr,text,3,0.2912,0.6486,0.5498,0.4059,0.4643,1.7319
-qwen2_5_vl_3b,nontext,3,0.2442,0.3212,0.9188,0.8182,0.8645,30.8275
-qwen2_5_vl_3b,text,3,0.3817,0.3598,0.7691,0.6805,0.72,50.2603
-tesseract,nontext,3,0.5773,0.7201,0.5826,0.3252,0.4088,0.6784
-tesseract,text,3,0.2379,0.4577,0.7456,0.571,0.6449,0.8356
