@@ -1,0 +1,215 @@
+model,category,sample_id,occlusion_type,occlusion_density,image_path,gt_path,status,error,latency_sec,generated_tokens,possibly_truncated,cer,wer,token_precision,token_recall,token_f1,gt_words,pred_words,prediction,ground_truth
+easyocr,text,White_Whitener__0p5pct__103.tar_1804.05375.gz_dg-TWn_15_ori,White_Whitener,0p5pct,E:\Projects\oprb_local\data\text\img\White_Whitener__0p5pct__103.tar_1804.05375.gz_dg-TWn_15_ori.jpg,E:\Projects\oprb_local\data\text\gt\White_Whitener__0p5pct__103.tar_1804.05375.gz_dg-TWn_15_ori.txt,ok,,3.149644299999636,,,0.30163537250151423,0.8092105263157895,0.28665207877461707,0.28728070175438597,0.28696604600219056,456,457,"DEY AND KRISHNENDU GONGOPADHYAY
+Corollary follows from Propsition ad Froposition
+Acknowledgement. Ths reseanch LuS supported prt by tha Internateonal Centre for
+Theor tcal (ICTS) during visit for partieapating the prxram Gcometry: Groups
+and  Dynamic Code: ICTS 99d 2017/ We thank: ICTS for the hospitality during the
+Work; Partial support also ackmowledy . frotn the DST projeet INT/RUS/RSF/P' &
+Wl stp'ported bM UGC' JRF during the course of this wonk. Dey
+KEFERENCES
+(BGNIS Valeriy 6 Bardakov. Krishnetclu Gongopadhyav; anal  Miklnil Neshchaulim Comtator Jue
+Fous ml Taud wekled braidl gronps. arXin arXiv:[N201383 %018
+IBHI4] Martin R Bridson uidHenry Wilton- On the  dilhiculty prezenting finitely   prezentabk  group
+Group: Gcom Dutk, 5(2);01-325 , 20HL.
+DGTSl Soutnya D nud Krishueudu Cougopadhyav: Commtator subgtoups &f wekled bruid
+Appl: 37 ""20 , '2018 , groue Tepoloqv
+IGLG9] Gorin aid Lin:  Algebraic €qquntions with contintous coefficients; #tdd Feeain 'Vztions 0
+the ulgebraic thcory of braids. Mat. Sb. (N,S ) 78 (120);579 610. 1969.
+(Js91] Gureth June David Singermnn Mapr ""Dermnp "" and trinngle Groups: In The Grothenducck thcory
+deanl denfants (Lurutray- 1998). Folune ""00 London Matha Lcn Nota  ScTa pagC I5-15
+Cambridge Univ. Frez? Canbridg"" , [994.
+Kho97] Mikhail KHvaov Docile groujus Truns, Anur; Mlath, Soc. 319(6)*2247-215, 1497
+Kzs Kalj | zicvaki Autotcrphism gtoup of Irer gToup : ceutralizur stabilizers . Algcbmu.
+150(21.13,-502 1992
+(Lio] T Michael Lonne, Presemtations %f subgroups of the braidd gToup Keneratedl Dower of band EcemlOns
+Toplry Appl , 157(7) 4127 1135, '2010.
+(Man97] Sandro Manfredini. Some sulgToups Artin $ brnid group . Topology AppL_ 78(1-24312 1997,
+ou braid grOutrs and rlated topic > (Jerusukmn. [995)
+MMRSO !] Wilhelt Mugus Abraham Karrzss Donakl Solitar. Combinatortal group thtory_ Dover Fubz
+Unc -MLnS Juc , Mlineola second editiou; ""KJ4, Prewntations of group Iurs gcuerators Mdl
+rclatiols.
+[MR] Jamie Mulholland andd Dale Rolfsen Local inclicability anad commutator subgroups of artin arXiv;math /(MMK[16. gTom. Artu
+(Orel?] Orcka On the €OImutants of Artin groups Dokl Akad. Naul , 442(6) :7|0 742.
+01""1 1C] Pimnt Aud `a Vereekin , Polyluxltal proxluct colunAAE ""02
+Artin ad Coxeter groupr Mat: 56, 207(I).[05 [26. 3016. MUDgIOup"" o right-angkyl
+(Vins a Amcrew Vnc Comlsinatorinl maps Combin, Theory Scv. B, 31():1 21 198
+Vin* Andrew Vince: Regwlor corbinatorial unps. Combin Tlonv Scr, B 35(3).256 277 , 1983
+Tocu Udaar Voevods-ky Flags and grothendieck cartographical
+Meth; Pnprint, 1990 . Group in higher dimen-iOnS GSTIRCI
+MZin7s] M Zitucle . COmtants of Attin gronp y Uspeki Meta Nauk; 30(5(185)) 207-2u8 , 1975.
+INDLAN [NSTITUTE OF ScIENCE EDUcATIOX AND RESEARCH (IISER) MoHALl; 0. MANAULL; FUNJAB 1 40*06 , SEGOU SAS VAGAR =
+IS
+Email address: Houmaa A7ccn Cgfal1
+[NDLAN INSTITVTE OF SCIENCE EDuCATIOX AND RESEARCH (IISER ) MonAL SECTOR *1_ S.S NAGAAR ,
+MANAULI; F UNAB 103G INDla
+Email address; kr Ehnendue Jsetnona i ac.1n, krishnondugOgmail","16 SOUMYA DEY AND KRISHNENDU GONGOPADHYAY Corollary 1.4 follows from Proposition 4.4. and Proposition 4.7. Acknowledgement. This research was supported in part by the International Centre for Theoretical Sciences (ICTS) during a visit for participating in the program - Geometry, Groups and Dynamics (Code: ICTS/ggd2017/11). We thank ICTS for the hospitality during the work. Partial support is also acknowledged from the DST project INT/RUS/RSF/P-2. Dey was supported by a UGC JRF during the course of this work. References [BGN18] Valeriy G. Bardakov, Krishnendu Gongopadhyay, and Mikhail V. Neshchadim. Commutator sub- groups of virtual and welded braid groups. arXiv, arXiv:1802.01383, 2018. [BW11] Martin R. Bridson and Henry Wilton. On the diﬃculty of presenting ﬁnitely presentable groups. Groups Geom. Dyn., 5(2):301–325, 2011. [DG18] Soumya Dey and Krishnendu Gongopadhyay. Commutator subgroups of welded braid groups. Topology Appl., 237:7–20, 2018. [GL69] E. A. Gorin and V. Ja. Lin. Algebraic equations with continuous coeﬃcients, and certain questions of the algebraic theory of braids. Mat. Sb. (N.S.), 78 (120):579–610, 1969. [JS94] Gareth Jones and David Singerman. Maps, hypermaps and triangle groups. In The Grothendieck theory of dessins d’enfants (Luminy, 1993), volume 200 of London Math. Soc. Lecture Note Ser., pages 115–145. Cambridge Univ. Press, Cambridge, 1994. [Kho97] Mikhail Khovanov. Doodle groups. Trans. Amer. Math. Soc., 349(6):2297–2315, 1997. [Kz92] Saˇ so Kalajdˇ zievski. Automorphism group of a free group: centralizers and stabilizers. J. Algebra, 150(2):435–502, 1992. [L¨10] Michael Lo¨nne. Presentations of subgroups of the braid group generated by powers of band generators. Topology Appl., 157(7):1127–1135, 2010. [Man97] Sandro Manfredini. Some subgroups of Artin’s braid group. Topology Appl., 78(1-2):123–142, 1997. Special issue on braid groups and related topics (Jerusalem, 1995). [MKS04] Wilhelm Magnus, Abraham Karrass, and Donald Solitar. Combinatorial group theory. Dover Pub- lications, Inc., Mineola, NY, second edition, 2004. Presentations of groups in terms of generators and relations. [MR] Jamie Mulholland and Dale Rolfsen. Local indicability and commutator subgroups of artin groups. ArXiv, arXiv:math/0606116. [Ore12] S. Yu. Orevkov. On the commutants of Artin groups. Dokl. Akad. Nauk, 442(6):740–742, 2012. [PV16] T. E. Panov and Ya. A. Ver¨evkin. Polyhedral products and commutator subgroups of right-angled Artin and Coxeter groups. Mat. Sb., 207(11):105–126, 2016. [Vin83a] Andrew Vince. Combinatorial maps. J. Combin. Theory Ser. B, 34(1):1–21, 1983. [Vin83b] Andrew Vince. Regular combinatorial maps. J. Combin. Theory Ser. B, 35(3):256–277, 1983. [Voe90] Vladimir Voevodsky. Flags and grothendieck cartographical group in higher dimensions. CSTARCI Math. Preprints, 1990. [Zin75] V. M. Zinde. Commutants of Artin groups. Uspehi Mat. Nauk, 30(5(185)):207–208, 1975. Indian Institute of Science Education and Research (IISER) Mohali, Sector 81, SAS Nagar, P. O. Manauli, Punjab 140306, India. Email address: soumya.sxccal@gmail.com Indian Institute of Science Education and Research (IISER) Mohali, Sector 81, SAS Nagar, P. O. Manauli, Punjab 140306, India. Email address: krishnendu@iisermohali.ac.in, krishnendug@gmail.com"
+easyocr,text,Black_Ink__2p0pct__100.tar_1506.08581.gz_Arxiv_makantasis_4_ori,Black_Ink,2p0pct,E:\Projects\oprb_local\data\text\img\Black_Ink__2p0pct__100.tar_1506.08581.gz_Arxiv_makantasis_4_ori.jpg,E:\Projects\oprb_local\data\text\gt\Black_Ink__2p0pct__100.tar_1506.08581.gz_Arxiv_makantasis_4_ori.txt,ok,,1.183111900001677,,,0.26537216828478966,0.5752577319587628,0.6458333333333334,0.44742268041237115,0.5286236297198539,485,336,"In order I0 not epress any specific preference about the form Of the Gaussian components through the introxluction of
+priors uninformative priors by setting the values of hyperparameters Io. Du. and bw appropate Values #> shown
+Scctou
+Having defined the parametrie form of observed data; latent variables and parameters distributions; Our Fonl #PPIOX -
+Imate the posterior distribution /(YIX and the model evidence p(X )  where Y {2.7T} is Ihe set with distribution
+'(Y which contains all model |atent variables and parameters Based on the Bayes rule; which states that p( X)u(YIX)
+P(X the logarithi of distribution p(X can be expressed
+Inp(X) = fvY)lu ""XxYLax - (I0a)
+4(Y)
+faY)ln ""YYXLaY
+C(q) KL(glle) (Ob)
+where K L(allp) isthe Kullback-Leibler divergence between q(Y and p(YAX ) distributions and E(q) is the loucr bound of
+Inp( X ) Since KLGlp) negaL € quantily . equals zero only if q(Y ) iS cyual to p(YIX) maximnization of Iup(X
+equivalent minimizing or k Lllp}. For minimizing KE(allp) and estimating p(X we exploit the EM algorithm,
+shown Section
+By making the #ssumption; based on Variational inference; that the distribution q(Y be factorized over M disjoint SL
+such ""(Y) I;"", ""(Y) shown in M: the optimal solution 9;(Y;) conesponds t0 Ihe minimization of K H(allp) is
+given by
+Ing, (Y;) E,A,llu/(X (
+whene E,+, [lnp(XX)I Ihe expectation of the joint distribution over all variables Y; for and € is # constant.
+mdeled through (121.
+Aing- we present the analytical solution for the optimal distributions 95 (Y;) for model purameters and latent
+optutal distributions q"" (217(*).7(r) and 7"" (elt).
+OPTIMAL MODEL FARAMETER DISTRIBUTIONS
+According t0 (5). (6). (8) and , listribution of all rando variables Can be faetorized as follows
+M(XZ=BT) =pXiz #T)p(Z =)
+(12)
+p(=)p(efr)plt)
+X corresponds (0 the set of the observed variables All proofs are given in Appendix _
+A1.  Optimal q"" ( Z ) distribution
+Using (1) and the factorized form of (12) the distribution of the optimized factor 9"" (Z) is given by Multinomial distri-
+bution 08 the: fomm","In order to not express any speciﬁc preference about the form of the Gaussian components through the introduction of priors, we use uninformative priors by setting the values of hyperparameters m , β , a and b to appropriate values as shown 0 0 0 0 in Section . Having deﬁned the parametric form of observed data, latent variables and parameters distributions, our goal is to approx- | { } imate the posterior distribution p(Y X) and the model evidence p(X), where Y = Z, (cid:36), µ, τ is the set with distribution | q(Y ), which contains all model latent variables and parameters. Based on the Bayes rule, which states that p(X)p(Y X) = p(X, Y ) the logarithm of distribution p(X) can be expressed as (cid:90) (cid:90) p(X, Y ) − ln p(X) = q(Y ) ln dY (10a) q(Y ) | − p(Y X) q(Y ) ln dY q(Y ) L || = (q) + KL(q p) (10b) || | L where KL(q p) is the Kullback-Leibler divergence between q(Y ) and p(Y X) distributions and (q) is the lower bound of || | ln p(X). Since KL(q p) is a non negative quantity, equals to zero only if q(Y ) is equal to p(Y X), maximization of ln p(X) || || is equivalent to minimizing of KL(q p). For minimizing KL(q p) and estimating p(X) we exploit the EM algorithm, as shown in Section . (cid:81) By making the assumption, based on variational inference, that the distribution q(Y ) can be factorized over M disjoint sets ∗ || such as q(Y ) = M q (Y ), as shown in [1], the optimal solution q (Y ) corresponds to the minimization of KL(q p) is i=1 i i j j given by ∗ E C ln q (Y ) = (cid:54) [ln p(X, Y )] + (11) j j i=j E (cid:54) C where (cid:54) [ln p(X, Y )] is the expectation of the joint distribution over all variables Y for j = i and is a constant. i=j j P(X, Y ) is modeled through (12). ∗ In the following, we present the analytical solution for the optimal distributions q (Y ) for model parameters and latent ∗ ∗ ∗ ∗ | j j variables, i.e. the optimal distributions q (Z), q ((cid:36)), q (τ) and q (µ τ). 3. OPTIMAL MODEL PARAMETER DISTRIBUTIONS According to (5), (6), (8) and (9), the joint distribution of all random variables can be factorized as follows | | p(X, Z, (cid:36), µ, τ) =p(X Z, µ, τ)p(Z (cid:36)) (12) | p((cid:36))p(µ τ)p(τ) X corresponds to the set of the observed variables. All proofs are given in Appendix . ∗ 3.1. Optimal q (Z) distribution ∗ Using (11) and the factorized form of (12) the distribution of the optimized factor q (Z) is given by a Multinomial distri- bution of the form ##LTLine## ##LTLine##"
+easyocr,text,Black_Ink__0p5pct__1.tar_1601.00226.gz_RCSurveyFinal2_12_ori,Black_Ink,0p5pct,E:\Projects\oprb_local\data\text\img\Black_Ink__0p5pct__1.tar_1601.00226.gz_RCSurveyFinal2_12_ori.jpg,E:\Projects\oprb_local\data\text\gt\Black_Ink__0p5pct__1.tar_1601.00226.gz_RCSurveyFinal2_12_ori.txt,ok,,0.8629882000022917,,,0.30663741086121776,0.5613577023498695,0.7170542635658915,0.4830287206266319,0.577223088923557,383,258,"SURVEY ON REVERSE CARLESON MEASUR
+Itl (ums out that the Paley-Wiener space PW can be viewed as certain type of model space: We
+follow [4S]. Let
+W(: ep
+be the atomic inner function with poitt mSS u and with weight 2T .
+(f)(e) 'f()dt .
+the Fourier transform on L? (R) . and
+J :L?(m) _ L(R) (Jg)(c) = #ZhG
+Ic is well known that 7 is unitary operator on [?(R) and change of variables will show that
+Jis unitary map from L?(m) onto [H(R). It is also known [48. p. 33] that
+(J)K""
+T: Llo,23) + L?I-T,w] (Th)() =h6+#)
+is the translation operator then
+(TSJ)Kw V(-T,t]
+and
+(FTS JKw PM
+Thus the Paley-Wiener space is an isometric copy of certain model space in prescribed way:
+An important set associated with an inner funetion its bouudary spectru
+(6.1) G(0) ;= {te T: Jle (2) = 0
+Using the factorization of € into = Blaschke product and singular inner function one CI show
+that when o(O) # T.there is two-dimensional open neighborhood $ containing T | -(O) such
+that €) has an analytie continuation to $2.
+Functions in model spaces can have more regularity than generic functions in Ht Indeed,
+result Of Moeller [38] says every function in Ke follows the behavior of its corresponding inner
+functions and has analytic continuation t0 two dimensional open neighborhood of T o(0).
+In fact, one an say little bit more Indeed, for every € € T 0(@) the evaluation functional
+Ecf = f(€) is continuous on Ke with
+IE:ll = ve()i:
+Thus","A SURVEY ON REVERSE CARLESON MEASURES 13 (cid:18) (cid:19) It turns out that the Paley-Wiener space P W can be viewed as a certain type of model space. We follow [48]. Let z + 1 Ψ(z) := exp 2π − (cid:90) z 1 be the atomic inner function with point mass at z = 1 and with weight 2π, √1 − (F f)(x) := e ixtf(t)dt, 2π R (cid:0) (cid:1) R the Fourier transform on L2( ), and − → R √1 1 x i J : L2(m) L2( ), (Jg)(x) = f . π x + i x + i R It is well known that F is a unitary operator on L2( ) and a change of variables will show that R J is a unitary map from L2(m) onto L2( ). It is also known [48, p. 33] that K (F J) = L2[0, 2π]. Ψ If → − T : L2[0, 2π] L2[ π, π], (T h)(x) = h(x + π) is the translation operator then K − (T F J) = L2[ π, π] Ψ and K (F T F J) = P W. Ψ Thus the Paley-Wiener space is an isometric copy of a certain model space in a prescribed way. An important set associated with an inner function is its boundary spectrum (cid:26) (cid:27) ∈ T | | (6.1) σ(Θ) := ξ : lim Θ (z) = 0 . → z ξ Using the factorization of Θ into a Blaschke product and a singular inner function, one can show (cid:54) T T \ that when σ(Θ) = , there is a two-dimensional open neighborhood Ω containing σ(Θ) such that Θ has an analytic continuation to Ω. Functions in model spaces can have more regularity than generic functions in H2. Indeed, a K result of Moeller [38] says every function in follows the behavior of its corresponding inner Θ T \ functions and has an analytic continuation to a two dimensional open neighborhood of σ(Θ). ∈ T \ In fact, one can say a little bit more. Indeed, fo(cid:112)r every ξ σ(Θ) the evaluation functional K E f = f(ξ) is continuous on with ξ Θ (cid:107) (cid:107) | (cid:48) | E = Θ (ξ) . ξ Thus ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##"
+easyocr,nontext,Through_Stamp__110.tar_1804.08127.gz_p_12_ori,Through_Stamp,110.tar_1804.08127.gz_p_12_ori,E:\Projects\oprb_local\data\nontext\img\Through_Stamp__110.tar_1804.08127.gz_p_12_ori.jpg,E:\Projects\oprb_local\data\nontext\gt\Through_Stamp__110.tar_1804.08127.gz_p_12_ori.txt,ok,,1.4526580999990983,,,0.6692351598173516,0.8644628099173554,0.4373259052924791,0.25950413223140495,0.3257261410788382,605,359,"CONFOHMAI t
+RMTOt hepilesixTATiUX
+ttubelby !0
+TXl[ eh
+Uha laft; sucxessful AAA approrimation naut uttnuluut ifloserdccuracM ntar te oj
+Fc pnurtd on thc ~cal o !0 - and thr (OMtfl, umplying Ihat cvcn thuiol
+""nluOr Sel Jranus pole Jnu the approrinalion MUIITUITI
+rna Monur aalt ulon aucryuhcn In the domam;
+ctut Julrr
+prohlem about the
+Figure 4.2 illustrater Elie Lui_hal-pltne Fuao Wetg"" ol angle Itc
+f(=) Ju the leftne ofH
+pucitave Tel 3TGI
+by the AAA orithn Wiel CEVL
+that thc fu Cllls TI black dots JU
+out t0 clist U.1: closest a10 EIO
+[-10= (aud the two Judw Mue curv is Ile, closely matche s the data and
+figure Are Thotute
+reprexent smwothlv Le'CI maxitatl ""IOT
+interpolate Tedeels rational approximation with 40 is clear
+This left panel ol Figure To improve this t0 Jetel Ole) for some hare ~pacing
+the ordler of 10 Tcfined thuat the data Wlu > neaT spacing O(e"") Aud
+that the Wuch Will Luvze to correspoudine waluc? will have minimal point
+O(). Chi: HIeAnS the accuracy Mci COFCIA' Lu 16-dligit flonting
+Iwene whete We mtlue difliculty will Hot accurately computable for CXCp
+the order of cOmpiion ""g4in ,
+Githmetic; ""Pkcinetfou tlw"" right [Ntu [ shows the Sallle whcre %, is #, plus
+illustrate this the values are taken to be f(, , approximation: while
+that itead of data values [ (=3). Now' the rational
+Eandoll complex perturbation of order Lua $ quite AFTMOIA hehavior neachy:
+still excellent Kaalaaue from the vertex might imagiue that the approximation in the
+Bascdl theet cure? uloue accurate than for tl thae Jeft.
+Wal. tines More fundlamental going
+right panel of Figure cuny hiut tlat something appoxitation domain LTCC
+However; the loop in the pok in the ad resicle s OH the onler
+#TODG: In fact , this ratioual function has Mrta thc order of [0 ~putious;
+ofthcn happens, with real the origiua probet; these poles
+From the point of view non-unalytic perturlutiotoertex tle fitting data They
+they have been introduced bt"" te MCAIS there 12
+littlee effect awy fron the vertex but near the ttrOr iufinite. (ne Iight   not
+#ill hav approximation dotuain in which
+pction of the","Rational representation of conformal maps 13 exact z values z values perturbed by 10−12 .002 .002 0 0 -.002 -.002 0 .002 .004 .006 0 .002 .004 .006 Fig. 4.2. On the left, successful AAA approximation near a z1/4 singularity. On the right, − the values zj have been perturbed on the scale of 10 12, and the interpolant loses accuracy near the corner. Moreover, it now has poles inside the approximation domain, implying that even though the ∞ error is still very small almost everywhere in the domain, its maximum is . Figure 4.2 illustrates the situation. The problem considered here is the map w = f(z) = z1/4 of the right half-plane onto the wedge of angle π/4 about the positive real axis. In the left panel of the ﬁgure, this function has been approximated − by the AAA algorithm with tolerance 10 7 based on data at 200 points z ﬁxed so j that the images f(z ) are equispaced along the two sides of the wedge near w = 0 j out to a distance 0.1. Thus the points z themselves lie in the imaginary interval − − − j ± − [ 10 4i, 10 4i], and the two values closest to 0 are 10 12i. The black dots in the ﬁgure are the data, and the blue curve is the AAA approximant. The behavior we see represents just what one would hope for. The curve closely matches the data and interpolates smoothly in-between. This left panel of Figure 4.2 reﬂects a rational approximation with a maximal error − (cid:28) − on the order of 10 4. To improve this to a level O(ε) for some ε 10 4, it is clear that the mesh will have to be reﬁned so that the data values near w = 0 have spacing O(ε). This means the corresponding z values will have minimal spacing O(ε4). And here is where we see the diﬃculty in accuracy near corners. In 16-digit ﬂoating point (cid:28) arithmetic, spacings on the order of ε4 will not be accurately computable for ε 1. To illustrate this eﬀect, the right panel shows the same computation again, except that instead of data values f(z ), the values are taken to be f(z˜ ), where z˜ is z plus a j − j j j random complex perturbation of order 10 12. Now the rational approximation, while still excellent away from the vertex, has quite erroneous behavior nearby. Based on these curves alone, one might imagine that the approximation in the right panel of Figure 4.2 was, say, ten times less accurate than for the one on the left. However, the loop in the curve is a hint that something more fundamental is going wrong. In fact, this rational function has poles in the approximation domain—three − of them, as it happens, with real parts on the order of 10 8 and residues on the order − of 10 7. From the point of view of the original problem, these poles are spurious; they have been introduced by the non-analytic perturbation of the ﬁtting data. They will have very little eﬀect away from the vertex, but near the vertex, it means there is a portion of the approximation domain in which the error is inﬁnite. One might not ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##"
+easyocr,nontext,White_Burnt__2p0pct__102.tar_1804.05140.gz_w_actaAM_29_ori,White_Burnt,2p0pct,E:\Projects\oprb_local\data\nontext\img\White_Burnt__2p0pct__102.tar_1804.05140.gz_w_actaAM_29_ori.jpg,E:\Projects\oprb_local\data\nontext\gt\White_Burnt__2p0pct__102.tar_1804.05140.gz_w_actaAM_29_ori.txt,ok,,0.5461944999988191,,,0.6213114754098361,0.8990825688073395,0.26436781609195403,0.21100917431192662,0.23469387755102045,109,87,"23(111)[170]
+moaleleed Wit h the EAMI potentinl Tae
+T 109.591 tke evolutionary algorithm GD with enrgy
+Figure 9: Two struetures ol 'le ) 36urT Appch algorithiu @ul 2 3 with epergy
+Firucture preclicted b7 both Shenad Grfe ppdictecd 6 the evolutiomgy Stult t0 vicw [. view""
+JGn 18 I1? The grouud tu Tickellc' Atc] 'e tight-hand paneti TPire Bowdeto nndl reea
+TGn 2.80 Tle |eft-hnnel sicle respeetively: The dilfetont Vta describedl in Fig:
+aud view ol' tle Louucury. positions btween (1O) planes,
+that the GB atoms occupy","Figure 9: Two structures of the ( ◦) GB modeled with the EAM1 potential. (a) The Σ3(111)[110] θ = 109.5 structure predicted by both the -surface approach and the evolutionary algorithm at [n]=0 with energy γ J/m . (b) The ground state predicted by the evolutionary algorithm at [n]=2/3 with energy γGB = 2.83 2 J/m . The left-hand side, the middle and the right-hand panels correspond to view 1, view 2 γGB = 2.80 2 and view 3 of the boundary, respectively. The diﬀerent views are described in Fig. 6. Views 2 and 3 reveal that the GB atoms occupy positions in between (110) planes. 30 ##LTFigure## ##LTLine##"
+easyocr,nontext,White_Whitener__2p0pct__105.tar_1408.4320.gz_Casimir_for_dielectric_grating_NMGA_v3_0_ori,White_Whitener,2p0pct,E:\Projects\oprb_local\data\nontext\img\White_Whitener__2p0pct__105.tar_1408.4320.gz_Casimir_for_dielectric_grating_NMGA_v3_0_ori.jpg,E:\Projects\oprb_local\data\nontext\gt\White_Whitener__2p0pct__105.tar_1408.4320.gz_Casimir_for_dielectric_grating_NMGA_v3_0_ori.txt,ok,,2.470912299999327,,,0.6347502191060473,0.9071117561683599,0.21348314606741572,0.16545718432510886,0.1864268192968111,689,534,"Casimir-Lifshitz force
+out of thermal equilibrium
+Antonic Noto,"" ? Riccnralo betwcen dielectric gratings
+Uutetslte Montmn Ilic , Mexsina, Brahim Guizal
+Dipurtwnento CNRS  Laboratoir Lalirutoue Charde > Conlomb UMR 6221 aic Mauro Antezzn'
+di Fisken Chaticu Ur Chaita ` Coulomb UMR 5227 ""34095, 3i0""5. Mentm Iliet; Funce
+luatutu Uuterttuun degla Studi Palrnmnu and CNISA Via' MMhTafi Fancy Montpellun.
+Hnua (Dateda I0} [at Satnt-Michel 75005 Pan 86, [-90128 Pelre. Waly
+""6, 2020) Ftonc
+We elculate
+Inmellr Kratings bink Casimir-Lifshitz ADWT SetI quilaicling
+tcmpetatuTO caulculetion ef thc Jillttem Tetxtalures #nd iTnsut sifferent I dielectric
+derutca [0tat tMAL AiR tha Ftiet Modnl Mul hasel ot thc Knonked;€ evirOHt bavinx thtral
+4nlng thc thnax (ciW}Tilt ITA? t sslet The Achaviot ol tlce presure charactetizad Cnrnug opMTnturs:
+offeta sich scenario Ehtot that interplav etut u hol-tqquilibium 5utnc piraniter> of tcnil Tlu
+ote atrongly Texlunced mmpulatiol uer I4icula cierta ad pletric perioclicitv
+obtainieel, Trutunt utke Tnkc? 6itel luen
+Remarkably; the {ratositi7 ausla4lia 07 tune m coutrolling Munu , TGpuA pretsure
+tlie €ate of tw cab, jmnpls inK 7y urutiun rpulsiou 4r Ineelutu Au Natem
+PAC'S Quu expHnwnt al pmL CFct Ior te Ob TVatiod Oferexrd with ropett
+'220-m 1279 Dj. repukjou_
+02.Ct, 12,50,L6
+JDUCTION
+davelop d ta deal with the'
+Casituir-E Lifshitz   force in SheEial cqquilibrium and Mtet Froblem Of the force out of
+from Uhe fluctuntions of the interactiot oiletuating 2or More (25 27] trdlusfer_bctuxrn (wo [17
+Ltiup Itm7 ""ompl sflctromaguutic fickdd and e5 clectromagnetic fick] ohitra;y } boxlick. The physics of Ul
+6x{ ehcoretically dletived bv Casituir plarizable bexlies. stinlatexl tluc NIldy ol utlur 9E thermal equilibrium ( Jur abo
+Idenlizevl cxnfiguratior 1948 /1 4in tbt Uae Aah Mum populations efccts ~uch the mtanip
+pnto? a4 Temxetatuo ] Exlectly condlucting peral [30, 31]. 28 ""91 emtanglement
+Onuor generalized te culculation Later. Lifshitz Anel collabe
+HatI uhitTAry to the (54"" bodlie
+Cum iiicu] properties #nd of finite temper- T2
+verificxl for Jtm} Casimir Lifshitz interaction; Hctett cxpe rinnentally
+Ctrilution ECometries Fezults Inu
+tions M Origiuating from $ ACHURU Wte lluctut-
+Iu pWey temperature, the other One
+M whien (Aluct uations i The lautter becother
+than the th #Trtiug horlitz IniK""T
+LcIll wavelength Ar cmperat urc; hc/ke ol thle Order
+Tacel ouly n] Thia expaits u
+thertnal equilibriun [Sfeutly experimentally olserved ,
+Nevertheless; the situaticl
+chermal ""quilibrin. irt completely chnges Out
+30 Iutt 4luc""  Atom-suface thcoretically predictedd
+ferred Casimir-Foldet interaction eisually""
+SEitativoly modifcd with luce) qqualitatively atcd
+NM [6 FCsDex t thertal eqquilily Ti
+uru per-au: bchaviors #ppear; ta
+repulsive (being only attractive fure
+tlw WempxTatur) ind it ""qquililrium) 3trongly tunable by ther- Fikum (Color ulitu
+verificy] involverl Ilc *tem This [celifsik UkA- Inbekea wich Aa Gauetry of th Aeni: Twu Brte
+seraticl ""%UT , providing the firotu pFerliction usln Tlw grat buisa distance d. alwalys axutnerl to
+(heTual eflects Thaze rsuits pverl ""Xperentalol rals; AIC Infuite Ae fv Ma g""tutal Iiuk: of dilletont Inta`
+(hcral rCUe#d eqquiliboriutu interest it' Casimir-Lifshitz ellects $ut th"" with the wan: priod FTh Alntt perioxlic in the difcc=
+lor {Ko slnbs [ lo] tact, this eie Stc liee| tbe grating 1,2, Ahekt7 Dengths SX!Ugatiou depthy MAHI
+JIIc| more recently several prLaCne ACOmS 011-16] This de fitia > filling Tuctorn UD pnn
+dillcrent appracles have br","Casimir-Lifshitz force out of thermal equilibrium between dielectric gratings Antonio Noto,1,2,3 Riccardo Messina,1,2 Brahim Guizal,1,2 and Mauro Antezza1,2,4 1Universit´e Montpellier 2, Laboratoire Charles Coulomb UMR 5221 - F-34095, Montpellier, France 2CNRS, Laboratoire Charles Coulomb UMR 5221 - F-34095, Montpellier, France 3Dipartimento di Fisica e Chimica dell’Universita` degli Studi di Palermo and CNISM, Via Archiraﬁ 36, I-90123 Palermo, Italy 4Institut Universitaire de France - 103, bd Saint-Michel - F-75005 Paris, France (Dated: May 26, 2020) We calculate the Casimir-Lifshitz pressure in a system consisting of two diﬀerent 1D dielectric lamellar gratings having two diﬀerent temperatures and immersed in an environment having a third temperature. The calculation of the pressure is based on the knowledge of the scattering operators, deduced using the Fourier Modal Method. The behavior of the pressure is characterized in detail as a function of the three temperatures of the system as well as the geometrical parameters of the two gratings. We show that the interplay between non-equilibrium eﬀects and geometrical periodicity oﬀers a rich scenario for the manipulation of the force. In particular, we ﬁnd regimes where the force can be strongly reduced for large ranges of temperatures. Moreover, a repulsive pressure can be obtained, whose features can be tuned by controlling the degrees of freedom of the system. Remarkably, the transition distance between attraction and repulsion can be decreased with respect to the case of two slabs, implying an experimental interest for the observation of repulsion. PACS numbers: 12.20.-m, 42.79.Dj, 42.50.Ct, 42.50.Lc I. INTRODUCTION developed to deal with the problem of the force out of thermal equilibrium and heat transfer between two [17– 24] or more [25–27] arbitrary bodies. The physics of the Casimir-Lifshitz force in an interaction originating electromagnetic ﬁeld out of thermal equilibrium has also from the ﬂuctuations of the electromagnetic ﬁeld and ex- 2 stimulated the study of other eﬀects, such as the manip- isting between any couple of polarizable bodies. It was ulation of atomic populations [28, 29] and entanglement ﬁrst theoretically derived by Casimir in 1948 [1, 2] in the [30, 31]. idealized conﬁguration of two perfectly conducting paral- lel plates at zero temperature. Later, Lifshitz and collab- orators generalized the calculation to the case of bodies having arbitrary optical properties and of ﬁnite tempera- ture [3]. The Casimir-Lifshitz interaction, experimentally veriﬁed for several diﬀerent geometries [4], results from two contributions, one originating from vacuum ﬂuctua- tions and present also at zero temperature, the other one from purely thermal ﬂuctuations. The latter becomes rel- evant when the distance separating the bodies is larger (cid:126) than the thermal wavelength λ = c/k T, of the order T B of 8 µm at ambient temperature. This explains why it 1 has been only very recently experimentally observed at thermal equilibrium [5]. Nevertheless, the situation completely changes out of thermal equilibrium. It was ﬁrst theoretically predicted in 2005 that the atom-surface interaction (usually re- ferred to as Casimir-Polder force) is qualitatively and quantitatively modiﬁed with respect to thermal equilib- rium [6, 7]. New power-law behaviors appear, the force can turn into repulsive (being only attractive at ther- Figure 1: (Color online) Geometry of the system. Two grat- mal equilibrium) and it is strongly tunable by modifying ings, labeled with 1 and 2, at a distance d, always assumed to the temperatures involved in the system. This prediction be positive. The gratings, in general made of diﬀerent mate- rials, are inﬁnite in the xy plane, and periodic in the x direc- was veriﬁed in 2007, providing the ﬁrst experimental ob- tion with the same period D. They have corrugation depths servation of thermal eﬀects [8]. These results paved the h (i = 1, 2), thicknesses δ and lengths of the upper part of way to a renewed interest in Casimir-Lifshitz eﬀects out i i the grating l . This deﬁnes the ﬁlling factors f = l /D. of thermal equilibrium. In fact, this eﬀect was studied i i i for two slabs [9, 10] and in presence of atoms [11–16], and more recently several diﬀerent approaches have been ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##"

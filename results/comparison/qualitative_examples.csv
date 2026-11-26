@@ -1,0 +1,162 @@
+model,kind,sample_id,category,occlusion_type,cer,wer,gt_head,pred_head
+doctr,best,White_Whitener__0p5pct__103.tar_1804.05375.gz_dg-TWn_15_ori,text,White_Whitener,0.1399152029073289,0.25219298245614036,"16 SOUMYA DEY AND KRISHNENDU GONGOPADHYAY Corollary 1.4 follows from Proposition 4.4. and Proposition 4.7. Acknowledgement. This research was supported in part by the International Centre for Theoretical Sciences (ICTS) during a visit for participating in the program - Geometry, Groups and Dynamics (Code: ICTS/ggd2017/11). We thank ICTS for the hospitality during the work. Partial support is also ","16
+
+MYA DEY AND KRISHNENDU GONGOPADHYAY
+Corollary La follows from Proposition [4.4) and Proposition 1.7]
+
+Acknowledgement. This research was supported in part by the International Centre
+Theoretical ( nces (ICTS) during a visitfor participating in the program
+
+for
+
+and Dynamic (Code: ICTS/a9d2017/) 1 We thank ICTS for the
+
+Geometry, Groups
+
+work. Partial support is also acknowledge from the DST
+
+h"
+doctr,best,Black_Ink__2p0pct__100.tar_1506.08581.gz_Arxiv_makantasis_4_ori,text,Black_Ink,0.20145631067961164,0.41237113402061853,"In order to not express any speciﬁc preference about the form of the Gaussian components through the introduction of priors, we use uninformative priors by setting the values of hyperparameters m , β , a and b to appropriate values as shown 0 0 0 0 in Section . Having deﬁned the parametric form of observed data, latent variables and parameters distributions, our goal is to approx- | { } imate the ","In order to not express any specific preference about the form of the Gaussian components through the introduction of
+priors, we use uninformative priors by setting the values of hyperparameters mo. Bo. ao and bo to appropriate values as shown
+in Section
+Having defined the parametric form of observed data, latent variables and parameters distributions, our goal is to approx-
+imate the posterior di"
+doctr,worst,Through_Stamp__110.tar_1804.08127.gz_p_12_ori,nontext,Through_Stamp,0.519406392694064,0.6512396694214876,"Rational representation of conformal maps 13 exact z values z values perturbed by 10−12 .002 .002 0 0 -.002 -.002 0 .002 .004 .006 0 .002 .004 .006 Fig. 4.2. On the left, successful AAA approximation near a z1/4 singularity. On the right, − the values zj have been perturbed on the scale of 10 12, and the interpolant loses accuracy near the corner. Moreover, it now has poles inside the approximatio","13
+
+RATIONAL
+
+REPRESENTATION OF CONFORMAL MAPS
+
+values perturbed by 10-12
+
+exact : values
+
+002
+
+002
+
+002
+
+-002
+
+.002
+
+004
+
+006
+
+002
+
+.004
+
+006
+
+On the right,
+AAA epprosimgation near 21/4 singularity. loses accuracy near the
+FIG. 4.2. On the left, successful on the scale of1 10-12, and the interpolant implying that even though the
+the valucs #j have been it now perturbed has poles inside the appror"
+doctr,worst,White_Whitener__2p0pct__105.tar_1408.4320.gz_Casimir_for_dielectric_grating_NMGA_v3_0_ori,nontext,White_Whitener,0.5983786152497809,0.7808417997097242,"Casimir-Lifshitz force out of thermal equilibrium between dielectric gratings Antonio Noto,1,2,3 Riccardo Messina,1,2 Brahim Guizal,1,2 and Mauro Antezza1,2,4 1Universit´e Montpellier 2, Laboratoire Charles Coulomb UMR 5221 - F-34095, Montpellier, France 2CNRS, Laboratoire Charles Coulomb UMR 5221 - F-34095, Montpellier, France 3Dipartimento di Fisica e Chimica dell’Universita` degli Studi di Pale","Casimir-Lifshitz force out of thermal
+Antonio Noto,1.2.3
+
+equilibrium between dielectric
+
+""Uhnisersité
+
+Riccardo Messina, 1.2 Brahim
+
+gratings
+""CNRS, Montpellier 2 Laboratoire Charles Coulomb Guizal,1.2 and Mauro Antezzal.2.4
+""Dipartimento di Fisica e Chimica Laborataine Charles Coulomb UMR 5221 UMR 5221 F-34095,
+Institul dell'Unisersita degli Studi di Palermo F-34095, Montpeller, Monipellier, Fra"
+easyocr,best,Black_Ink__0p5pct__1.tar_1601.00226.gz_RCSurveyFinal2_12_ori,text,Black_Ink,0.30663741086121776,0.5613577023498695,"A SURVEY ON REVERSE CARLESON MEASURES 13 (cid:18) (cid:19) It turns out that the Paley-Wiener space P W can be viewed as a certain type of model space. We follow [48]. Let z + 1 Ψ(z) := exp 2π − (cid:90) z 1 be the atomic inner function with point mass at z = 1 and with weight 2π, √1 − (F f)(x) := e ixtf(t)dt, 2π R (cid:0) (cid:1) R the Fourier transform on L2( ), and − → R √1 1 x i J : L2(m) L2( ","SURVEY ON REVERSE CARLESON MEASUR
+Itl (ums out that the Paley-Wiener space PW can be viewed as certain type of model space: We
+follow [4S]. Let
+W(: ep
+be the atomic inner function with poitt mSS u and with weight 2T .
+(f)(e) 'f()dt .
+the Fourier transform on L? (R) . and
+J :L?(m) _ L(R) (Jg)(c) = #ZhG
+Ic is well known that 7 is unitary operator on [?(R) and change of variables will show that
+Jis u"
+easyocr,best,Black_Ink__2p0pct__100.tar_1506.08581.gz_Arxiv_makantasis_4_ori,text,Black_Ink,0.26537216828478966,0.5752577319587628,"In order to not express any speciﬁc preference about the form of the Gaussian components through the introduction of priors, we use uninformative priors by setting the values of hyperparameters m , β , a and b to appropriate values as shown 0 0 0 0 in Section . Having deﬁned the parametric form of observed data, latent variables and parameters distributions, our goal is to approx- | { } imate the ","In order I0 not epress any specific preference about the form Of the Gaussian components through the introxluction of
+priors uninformative priors by setting the values of hyperparameters Io. Du. and bw appropate Values #> shown
+Scctou
+Having defined the parametrie form of observed data; latent variables and parameters distributions; Our Fonl #PPIOX -
+Imate the posterior distribution /(YIX and the "
+easyocr,worst,White_Burnt__2p0pct__102.tar_1804.05140.gz_w_actaAM_29_ori,nontext,White_Burnt,0.6213114754098361,0.8990825688073395,"Figure 9: Two structures of the ( ◦) GB modeled with the EAM1 potential. (a) The Σ3(111)[110] θ = 109.5 structure predicted by both the -surface approach and the evolutionary algorithm at [n]=0 with energy γ J/m . (b) The ground state predicted by the evolutionary algorithm at [n]=2/3 with energy γGB = 2.83 2 J/m . The left-hand side, the middle and the right-hand panels correspond to view 1, view","23(111)[170]
+moaleleed Wit h the EAMI potentinl Tae
+T 109.591 tke evolutionary algorithm GD with enrgy
+Figure 9: Two struetures ol 'le ) 36urT Appch algorithiu @ul 2 3 with epergy
+Firucture preclicted b7 both Shenad Grfe ppdictecd 6 the evolutiomgy Stult t0 vicw [. view""
+JGn 18 I1? The grouud tu Tickellc' Atc] 'e tight-hand paneti TPire Bowdeto nndl reea
+TGn 2.80 Tle |eft-hnnel sicle respeetively:"
+easyocr,worst,White_Whitener__2p0pct__105.tar_1408.4320.gz_Casimir_for_dielectric_grating_NMGA_v3_0_ori,nontext,White_Whitener,0.6347502191060473,0.9071117561683599,"Casimir-Lifshitz force out of thermal equilibrium between dielectric gratings Antonio Noto,1,2,3 Riccardo Messina,1,2 Brahim Guizal,1,2 and Mauro Antezza1,2,4 1Universit´e Montpellier 2, Laboratoire Charles Coulomb UMR 5221 - F-34095, Montpellier, France 2CNRS, Laboratoire Charles Coulomb UMR 5221 - F-34095, Montpellier, France 3Dipartimento di Fisica e Chimica dell’Universita` degli Studi di Pale","Casimir-Lifshitz force
+out of thermal equilibrium
+Antonic Noto,"" ? Riccnralo betwcen dielectric gratings
+Uutetslte Montmn Ilic , Mexsina, Brahim Guizal
+Dipurtwnento CNRS  Laboratoir Lalirutoue Charde > Conlomb UMR 6221 aic Mauro Antezzn'
+di Fisken Chaticu Ur Chaita ` Coulomb UMR 5227 ""34095, 3i0""5. Mentm Iliet; Funce
+luatutu Uuterttuun degla Studi Palrnmnu and CNISA Via' MMhTafi Fancy Montpellun.
+"
+qwen2_5_vl_3b,best,White_Whitener__0p5pct__103.tar_1804.05375.gz_dg-TWn_15_ori,text,White_Whitener,0.056632344033918834,0.1118421052631579,"16 SOUMYA DEY AND KRISHNENDU GONGOPADHYAY Corollary 1.4 follows from Proposition 4.4. and Proposition 4.7. Acknowledgement. This research was supported in part by the International Centre for Theoretical Sciences (ICTS) during a visit for participating in the program - Geometry, Groups and Dynamics (Code: ICTS/ggd2017/11). We thank ICTS for the hospitality during the work. Partial support is also ","Corollary 1.1 follows from Proposition 4.4 and Proposition 4.7
+
+Acknowledgement. This research was supported in part by the International Centre for Theoretical Physics (ICTS) during a visit for participating in the program - Geometry, Groups and Dynamics. Code: ICTS/gyd2017/. We thank ICTS for the hospitality during the work. Partial support is also acknowledged from the DST project INT/RUS/RSF/P"
+qwen2_5_vl_3b,best,Through_Stamp__110.tar_1804.08127.gz_p_12_ori,nontext,Through_Stamp,0.24800228310502284,0.2545454545454545,"Rational representation of conformal maps 13 exact z values z values perturbed by 10−12 .002 .002 0 0 -.002 -.002 0 .002 .004 .006 0 .002 .004 .006 Fig. 4.2. On the left, successful AAA approximation near a z1/4 singularity. On the right, − the values zj have been perturbed on the scale of 10 12, and the interpolant loses accuracy near the corner. Moreover, it now has poles inside the approximatio","RATIONAL REPRESENTATION OF CONFORMAL MAPS
+
+13
+
+Fig. 4.2: On the left, successful AAA approximation near a z^1/4 singularity. On the right, the values z_j have been perturbed on the scale of 10^-12, and the interpolant loses accuracy near the corner. Moreover, it now has poles inside the approximation domain, implying that even though the error is very small almost everywhere in the domain, its max"
+qwen2_5_vl_3b,worst,Black_Ink__2p0pct__100.tar_1506.08581.gz_Arxiv_makantasis_4_ori,text,Black_Ink,0.5586569579288025,0.4350515463917526,"In order to not express any speciﬁc preference about the form of the Gaussian components through the introduction of priors, we use uninformative priors by setting the values of hyperparameters m , β , a and b to appropriate values as shown 0 0 0 0 in Section . Having deﬁned the parametric form of observed data, latent variables and parameters distributions, our goal is to approx- | { } imate the ","In order to not express any specific preference about the form of the Gaussian components through the introduction of priors, we use uninformative priors by setting the values of hyperparameters $m_0$, $\beta_0$, $a_0$ and $b_0$ to appropriate values as shown in Section .
+
+Having defined the parametric form of observed data, latent variables and parameters distributions, our goal is to approximate"
+qwen2_5_vl_3b,worst,Black_Ink__0p5pct__1.tar_1601.00226.gz_RCSurveyFinal2_12_ori,text,Black_Ink,0.5298957761930884,0.5326370757180157,"A SURVEY ON REVERSE CARLESON MEASURES 13 (cid:18) (cid:19) It turns out that the Paley-Wiener space P W can be viewed as a certain type of model space. We follow [48]. Let z + 1 Ψ(z) := exp 2π − (cid:90) z 1 be the atomic inner function with point mass at z = 1 and with weight 2π, √1 − (F f)(x) := e ixtf(t)dt, 2π R (cid:0) (cid:1) R the Fourier transform on L2( ), and − → R √1 1 x i J : L2(m) L2( ","It turns out that the Paley-Wiener space \( PW \) can be viewed as a certain type of model space. We follow [48]. Let
+\[
+\Psi(z) := \exp\left(2\pi \frac{z+1}{z-1}\right)
+\]
+be the atomic inner function with point mass at \( z = 1 \) and with weight \( 2\pi \),
+\[
+(\mathscr{F} f)(x) := \frac{1}{\sqrt{2\pi}} \int_{\mathbb{R}} e^{-ixt} f(t) dt,
+\]
+the Fourier transform on \( L^2(\mathbb{R}) \), and
+\"
+tesseract,best,White_Whitener__0p5pct__103.tar_1804.05375.gz_dg-TWn_15_ori,text,White_Whitener,0.17716535433070865,0.40131578947368424,"16 SOUMYA DEY AND KRISHNENDU GONGOPADHYAY Corollary 1.4 follows from Proposition 4.4. and Proposition 4.7. Acknowledgement. This research was supported in part by the International Centre for Theoretical Sciences (ICTS) during a visit for participating in the program - Geometry, Groups and Dynamics (Code: ICTS/ggd2017/11). We thank ICTS for the hospitality during the work. Partial support is also ","6 \ “MYA DEY AND KRISHNENDU GONGOPADITYAY
+
+Corollary {E}follows from Proposition} and Proposition [2]
+
+Acknowledgement, This research was supported in part by the International Centre for
+Theoretical < “neces (ICTS) during a visit for participating in the program - Geometry, Groups
+and Dynamics. (Code: ICTS/ggd2017/1.’. We thank ICTS for the hospitality during the
+work, Partial support is also ack"
+tesseract,best,Black_Ink__2p0pct__100.tar_1506.08581.gz_Arxiv_makantasis_4_ori,text,Black_Ink,0.23988673139158576,0.47835051546391755,"In order to not express any speciﬁc preference about the form of the Gaussian components through the introduction of priors, we use uninformative priors by setting the values of hyperparameters m , β , a and b to appropriate values as shown 0 0 0 0 in Section . Having deﬁned the parametric form of observed data, latent variables and parameters distributions, our goal is to approx- | { } imate the ","In order to not express any specific preference about the form of the Gaussian components through the introduction of
+Priors, we use uninformative priors by setting the values of hyperparameters mo, 3, ag and by to appropriate values as shown
+in Section
+
+Having defined the parametric form of observed data, latent variables and parameters distributions, our goal isto approx-
+imate the posterior dis"
+tesseract,worst,Through_Stamp__110.tar_1804.08127.gz_p_12_ori,nontext,Through_Stamp,0.5196917808219178,0.6628099173553719,"Rational representation of conformal maps 13 exact z values z values perturbed by 10−12 .002 .002 0 0 -.002 -.002 0 .002 .004 .006 0 .002 .004 .006 Fig. 4.2. On the left, successful AAA approximation near a z1/4 singularity. On the right, − the values zj have been perturbed on the scale of 10 12, and the interpolant loses accuracy near the corner. Moreover, it now has poles inside the approximatio","RATIONAL REPRESENTATION OF CONFORMAL MAPS 13
+
+exact 5 ates values perturbed by 10°!
+om : na ;
+02 02
+° rn ° =m
+42, On the left, succeed AAA eer ester (Om the right,
+
+the ess nace teen peered om the sale of racy near the
+the waa pac, maw has poesia the Pere re cain ampying that ever though Ore
+orn Mary mal abmos every inthe domaity St ‘maim 8 2:
+
+see represents hist
+interpolates smoothly in-between."
+tesseract,worst,White_Whitener__2p0pct__105.tar_1408.4320.gz_Casimir_for_dielectric_grating_NMGA_v3_0_ori,nontext,White_Whitener,0.7351007887817704,0.8737300435413643,"Casimir-Lifshitz force out of thermal equilibrium between dielectric gratings Antonio Noto,1,2,3 Riccardo Messina,1,2 Brahim Guizal,1,2 and Mauro Antezza1,2,4 1Universit´e Montpellier 2, Laboratoire Charles Coulomb UMR 5221 - F-34095, Montpellier, France 2CNRS, Laboratoire Charles Coulomb UMR 5221 - F-34095, Montpellier, France 3Dipartimento di Fisica e Chimica dell’Universita` degli Studi di Pale","Messina""? Brahim Guiza? and Mauro Antezzah 24
+‘Université Montpelier 8, Latoratonn harlce Cowioms UMR S221 ~ F-34095, Montpelier, France
+“CNRS, :
+
+F-34095, Montpellier, Prone
+
+hehe a Via Archive 36,1012 Patermo, Maly
+“nstitu Universitaire de Pree nt jSaint-Michet - F-75005 Paria
+
+(Dated: May 26, 2020),
+
+telat the CasinicLikies prewar a a system
+tenella gratings having two dillon ree ttre And immer"
