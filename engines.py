@@ -44,30 +44,33 @@ class EasyOCR:
 
 
 class PaddleOCRv:
-    """Hỗ trợ cả PaddleOCR 3.x (.predict) và 2.x (.ocr)."""
+    """PaddleOCR 3.x. Tự dùng GPU nếu cài paddlepaddle-gpu (nhanh ~30-50x so với CPU)."""
     def load(self):
+        import sys
+        # paddlex -> modelscope import torch; torch và paddle-gpu mang 2 bản cuDNN khác nhau,
+        # nạp cả 2 trong cùng process sẽ lỗi WinError 127. Process này chỉ chạy paddle nên chặn torch.
+        if "torch" not in sys.modules:
+            sys.modules["torch"] = None
+        import paddle
         from paddleocr import PaddleOCR
-        try:  # 3.x: tắt các module phụ, dùng model mobile cho nhẹ
-            self.ocr = PaddleOCR(
-                lang="en",
-                text_detection_model_name="PP-OCRv5_mobile_det",
-                text_recognition_model_name="en_PP-OCRv5_mobile_rec",
-                use_doc_orientation_classify=False,
-                use_doc_unwarping=False,
-                use_textline_orientation=False,
-                enable_mkldnn=False,  # oneDNN của paddle 3.2 trên CPU lỗi PIR (ConvertPirAttribute2RuntimeAttribute)
-            )
-            self.v3 = True
-        except Exception as e:
-            print("PaddleOCR 3.x config không dùng được, thử mặc định:", repr(e)[:200])
-            try:
-                self.ocr = PaddleOCR(lang="en", use_doc_orientation_classify=False,
-                                     use_doc_unwarping=False, use_textline_orientation=False,
-                                     enable_mkldnn=False)
-                self.v3 = True
-            except TypeError:  # 2.x
-                self.ocr = PaddleOCR(lang="en", use_angle_cls=False, show_log=False)
-                self.v3 = False
+        gpu = paddle.device.is_compiled_with_cuda() and paddle.device.cuda.device_count() > 0
+        device = "gpu:0" if gpu else "cpu"
+        if not gpu:
+            print("[paddleocr] CẢNH BÁO: đang chạy CPU (rất chậm ~15-30s/ảnh). "
+                  "Cài paddlepaddle-gpu, xem README.")
+        print(f"[paddleocr] paddle {paddle.__version__}, device={device}")
+        self.ocr = PaddleOCR(
+            lang="en",
+            text_detection_model_name="PP-OCRv5_mobile_det",
+            text_recognition_model_name="en_PP-OCRv5_mobile_rec",
+            use_doc_orientation_classify=False,
+            use_doc_unwarping=False,
+            use_textline_orientation=False,
+            text_recognition_batch_size=16,
+            device=device,
+            enable_mkldnn=False,  # oneDNN của paddle 3.2/3.3 trên CPU lỗi PIR (ConvertPirAttribute2RuntimeAttribute)
+        )
+        self.v3 = True
 
     def predict(self, path):
         items = []
@@ -87,6 +90,10 @@ class PaddleOCRv:
 
 class DocTR:
     def load(self):
+        import os
+        # docTR mặc định tạo ThreadPool mỗi lần predict -> trên Windows rò ~250 thread/ảnh,
+        # sau vài trăm ảnh: "OMP: Error #137: Cannot create thread". Tắt đi là hết.
+        os.environ["DOCTR_MULTIPROCESSING_DISABLE"] = "TRUE"
         from doctr.models import ocr_predictor
         m = ocr_predictor(det_arch=C.DOCTR_DET_ARCH, reco_arch=C.DOCTR_RECO_ARCH,
                           pretrained=True, assume_straight_pages=True)

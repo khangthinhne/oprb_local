@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 1 | Tesseract 5 (LSTM) | OCR | CPU |
 | 2 | EasyOCR (CRAFT + CRNN) | OCR | GPU |
-| 3 | PaddleOCR PP-OCRv5 mobile | OCR | CPU |
+| 3 | PaddleOCR PP-OCRv5 mobile | OCR | GPU |
 | 4 | docTR (DB-MobileNetV3 + CRNN-MobileNetV3) | OCR | GPU |
 | 5 | Qwen2.5-VL-3B-Instruct NF4 4-bit | VLM | GPU |
 
@@ -18,7 +18,11 @@ py -3.11 -m venv .venv
 .venv\Scripts\activate
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
 pip install -r requirements.txt
+pip install paddlepaddle-gpu==3.3.1 -i https://www.paddlepaddle.org.cn/packages/stable/cu126/
 ```
+
+PaddleOCR phải dùng `paddlepaddle-gpu`: bản CPU trên Windows phải tắt oneDNN (lỗi PIR) nên
+mất ~15–30 s/ảnh. Nếu lỡ cài bản CPU: `pip uninstall -y paddlepaddle` rồi cài lệnh trên.
 
 Tesseract: cài bản Windows từ https://github.com/UB-Mannheim/tesseract/wiki (để đường dẫn mặc định
 `C:\Program Files\Tesseract-OCR\`). Nếu cài chỗ khác: `set TESSERACT_CMD=D:\...\tesseract.exe`.
@@ -50,7 +54,7 @@ Lần đầu sẽ tải test set (~vài GB) và trọng số model; các lần s
 |---|---|---|
 | Tesseract | 2–4 s | ~1 h |
 | EasyOCR | 1–3 s | ~30–50 phút |
-| PaddleOCR mobile (CPU) | 2–5 s | ~1 h |
+| PaddleOCR mobile (GPU) | ~0.5 s | ~10 phút |
 | docTR | 0.5–1.5 s | ~15–25 phút |
 | Qwen2.5-VL-3B 4-bit | 30–90 s | **~10–24 h** |
 

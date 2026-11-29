@@ -11,5 +11,5 @@ tqdm
 pytesseract
 easyocr
 python-doctr[torch]>=0.10
-paddlepaddle>=3.0
+# paddlepaddle-gpu cài riêng (xem README), KHÔNG cài paddlepaddle bản CPU (rất chậm)
 paddleocr>=3.0

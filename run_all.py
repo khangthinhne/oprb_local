@@ -4,6 +4,7 @@
 - Ctrl+C 1 lần  -> bỏ qua (skip) model đang chạy, sang model kế.
 - Ctrl+C 2 lần liên tiếp (trong 3 giây) -> dừng toàn bộ.
 - Chạy lại script -> mỗi model tự resume từ ảnh chưa làm.
+- Model bị crash giữa chừng (lỗi C++/OMP...) -> tự khởi động lại và resume (tối đa --max-restarts lần).
 
 Ví dụ:
     python run_all.py                       # cả 5 model, 1000 ảnh
@@ -54,8 +55,21 @@ def run_one(model, args):
             except KeyboardInterrupt:
                 raise SystemExit("[run_all] dừng toàn bộ.")
             return "skipped", time.time() - t0
-    status = {0: "done", 3: "missing_dependency", 130: "skipped"}.get(rc, f"failed(rc={rc})")
+    status = {0: "done", 13: "missing_dependency", 130: "skipped"}.get(rc, f"crashed(rc={rc})")
     return status, time.time() - t0
+
+
+def run_with_restarts(model, args):
+    total = 0.0
+    for attempt in range(args.max_restarts + 1):
+        status, sec = run_one(model, args)
+        total += sec
+        if not status.startswith("crashed") or attempt == args.max_restarts:
+            break
+        if args.max_hours:
+            args = argparse.Namespace(**{**vars(args), "max_hours": max(0.01, args.max_hours - sec / 3600)})
+        print(f"[run_all] {model} {status} -> khởi động lại để resume ({attempt + 1}/{args.max_restarts})")
+    return status, total
 
 
 def main():
@@ -64,6 +78,7 @@ def main():
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--max-hours", type=float, default=None, help="giới hạn thời gian mỗi model/lượt")
     ap.add_argument("--no-retry-errors", action="store_true")
+    ap.add_argument("--max-restarts", type=int, default=5, help="số lần tự chạy lại khi model crash")
     args = ap.parse_args()
 
     # Chuẩn bị dữ liệu 1 lần trước (tải + chọn 1000 ảnh)
@@ -73,7 +88,7 @@ def main():
     log_path = C.OUTPUT_DIR / "run_status.json"
     log = json.loads(log_path.read_text(encoding="utf-8")) if log_path.exists() else {}
     for m in args.models:
-        status, sec = run_one(m, args)
+        status, sec = run_with_restarts(m, args)
         log[m] = {"status": status, "minutes": round(sec / 60, 1), "at": datetime.now().isoformat(timespec="seconds")}
         log_path.write_text(json.dumps(log, indent=2), encoding="utf-8")
         print(f"[run_all] {m}: {status} ({sec / 60:.1f} phút)")

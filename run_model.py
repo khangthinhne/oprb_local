@@ -6,6 +6,9 @@ import config as C
 from common import run_engine
 from engines import ENGINES
 
+# Không dùng 3: trên Windows abort() (vd. crash OMP/C++) cũng trả về 3
+EXIT_MISSING_DEP = 13
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -20,7 +23,7 @@ def main():
         sys.exit(130)
     except ImportError as e:
         print(f"[{a.model}] thiếu thư viện: {e}. Xem README để cài.")
-        sys.exit(3)
+        sys.exit(EXIT_MISSING_DEP)
 
 
 if __name__ == "__main__":
